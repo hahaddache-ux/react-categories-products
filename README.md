@@ -1,16 +1,55 @@
-# React + Vite
+🚀 Gestionnaire de Catégories et Produits
+Une application web moderne conçue avec React 18 et TailwindCSS v4 pour gérer efficacement un inventaire de produits organisé par catégories.
+ <img width="1035" height="348" alt="image" src="https://github.com/user-attachments/assets/ce367017-616f-4dca-acb3-dac8fe28fedf" />
+  <br/>
+  <p align="center">
+<img width="636"  height="475" alt="image" src="https://github.com/user-attachments/assets/9f2dc6fa-fdca-4cd3-92ac-757459c9d07c" />
+  </p> <br/>
+🛠️ Technologies Utilisées
+Frontend : React 18 (Vite.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Design : TailwindCSS v4 (Styling moderne et rapide)
 
-Currently, two official plugins are available:
+State Management : Hooks React (useState, useEffect)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Logique : JavaScript ES6+
 
-## React Compiler
+📂 Architecture du Projet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+src/
+├── components/         # Composants réutilisables
+│   ├── categories/     # Formulaires et listes de catégories
+│   └── products/       # Formulaires et listes de produits
+├── pages/              # Vues principales de l'application
+│   ├── CategoriesPage.jsx
+│   └── ProductsPage.jsx
+└── App.jsx             # Racine et gestion du state global
+```
+<br/>
+🌟 Fonctionnalités Principales
+📁 Gestion des Catégories
+CRUD Complet : Ajouter, modifier (édition directe) et supprimer des catégories.
 
-## Expanding the ESLint configuration
+Validation : Empêche l'ajout de catégories vides.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Interface Intuitive : Affichage d'un message si aucune catégorie n'est présente.
+
+📦 Gestion des Produits
+Détails Riches : Ajout de produits avec nom, prix et association à une catégorie.
+
+Liaison de Données (Data Join) : Chaque produit est lié à une categoryId. L'application affiche dynamiquement le nom de la catégorie correspondante dans la liste.
+
+Actions : Modification et suppression simplifiées.
+
+💡 Concepts React Mis en Pratique
+Props : Communication ascendante et descendante entre composants.
+
+State Lifting : Remontée de l'état pour synchroniser les produits et les catégories.
+
+Manipulation de Tableaux : Utilisation intensive de .map(), .filter() et .find().
+
+Rendu Conditionnel : Gestion des états vides et des formulaires d'édition.
+
+📝 Note de l'auteur
+Ce projet a été réalisé dans le cadre de mon apprentissage du développement Full Stack, avec un focus particulier sur la logique de liaison de données côté client. 
